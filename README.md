@@ -1,7 +1,7 @@
 <h1 align="left">selin mutlu</h1>
 
 <p align="left">
-  mathematics & computer science @ duke 
+  electrical/computer engineering & math @ duke 
 </p>
 
 <p align="left">
